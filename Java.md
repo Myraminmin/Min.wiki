@@ -47,7 +47,7 @@ Jconsole: Java进行系统调试和监控的工具
 |JDK 11 之后|无独立 JRE 目录|连 CLASSPATH 也不需要手动配置了，环境配置比旧版本简单很多|---|
 
 # FAQ
-### 1. 为什么没有 JRE 目录？
+## 1. 为什么没有 JRE 目录？
 JDK 9 之后（包括现在主流的 JDK 11、17、21），‌不再自带独立的 JRE 目录，这是正常现象，不是安装错误‌。JDK 本身就包含了完整的运行时环境，直接配置 JAVA_HOME 和 PATH 指向 JDK 的 bin 目录就能正常编译和运行 Java 程序。‌‌  
 从 JDK 9 开始，Java 引入了模块化系统，运行时组件被重构为模块。JDK 本身就是一个完整的“超级 JRE”，运行时能力已集成在其中，不再单独提供独立的 JRE 子目录。你执行 java 命令时，调用的是 JDK 目录下 bin 文件夹里的 java.exe，它会自动从 JDK 自带的模块库中加载所需模块。‌‌  
  1. 环境变量怎么配？   
@@ -64,7 +64,7 @@ JDK 9 之后（包括现在主流的 JDK 11、17、21），‌不再自带独立
 bin\jlink.exe --module-path jmods --add-modules java.desktop --output jre  
 执行成功后，JDK 目录下会生成一个 jre 文件夹。这个命令创建的是包含常用模块的标准 JRE；如果你只需要最小化运行时，可以把 java.desktop 换成 java.base（生成的体积更小，约 40MB）。‌‌
 
-### 2. jdk什么时候需要配置classpath？
+## 2. jdk什么时候需要配置classpath？
 
 在现代 Java 开发中，绝大多数场景下已经不再需要手动配置 CLASSPATH 环境变量。但了解它的历史背景和极少数特殊场景，有助于你更好地理解 Java 的类加载机制。  
 以下是关于何时需要配置 CLASSPATH 的详细说明：  
