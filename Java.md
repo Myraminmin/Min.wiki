@@ -77,18 +77,18 @@ Jconsole: Java进行系统调试和监控的工具
 &nbsp;&nbsp;&nbsp;&nbsp;Maven通过项目对象模型(POM)实现项目构建、依赖管理和文档生成，提供标准化的生命周期流程（clean/default/site）及常用命令如mvn compile、mvn install等操作。其采用集中式信息管理机制，通过预定义构建规则简化项目配置，支持本地仓库依赖共享，核心功能包括构建生命周期定义、插件系统扩展及自动化依赖下载。该工具被广泛应用于Apache Jakarta项目及企业级Java项目开发，同时也支持Kotlin、Scala等其他基于JVM的语言，支持多模块项目管理。其3.x版本在保持与Maven 2向后兼容性的基础上优化了性能与可用性，但自3.9.x版本起开始切断与Maven 2的向后兼容性，为Maven 4铺平道路。
 
 **核心概念速览：**  
-POM（Project Object Model）：项目的"身份证"，所有配置都写在一个 pom.xml 文件中，包括项目信息、依赖、插件等  
-依赖管理：声明需要的第三方库，Maven 自动从远程仓库下载到本地，无需手动拷贝 jar  
-构建生命周期：clean -> compile -> test -> package -> install，一条命令走到底  
-仓库体系：本地仓库 + 中央仓库（Maven Central）+ 自定义私服，层层缓存  
-约定优于配置：如果你遵循 Maven 默认的目录结构，很多配置可以直接省略  
+**POM（Project Object Model）**：项目的"身份证"，所有配置都写在一个 pom.xml 文件中，包括项目信息、依赖、插件等  
+**依赖管理**：声明需要的第三方库，Maven 自动从远程仓库下载到本地，无需手动拷贝 jar  
+**构建生命周期**：clean -> compile -> test -> package -> install，一条命令走到底  
+**仓库体系**：本地仓库 + 中央仓库（Maven Central）+ 自定义私服，层层缓存  
+**约定优于配置**：如果你遵循 Maven 默认的目录结构，很多配置可以直接省略  
 
 maven目录结构如下：  
 maven/  
-  bin/           <- mvn 命令所在  
-  boot/          <- 类加载器  
-  conf/          <- 全局配置 setting.xml  
-  lib/           <- Maven 自身依赖  
+  bin/， mvn 命令所在  
+  boot/， 类加载器  
+  conf/， 全局配置 setting.xml  
+  lib/， <- Maven 自身依赖  
 
 
 
