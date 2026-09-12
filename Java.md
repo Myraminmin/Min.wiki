@@ -1,7 +1,7 @@
 # Java
 Java是一门通用的、基于类的、面向对象的编程语言，同时它也是一款跨平台的软件，能够实现“一次编写，到处运行”。由Sun Microsystems公司于1995年推出，现归属于甲骨文公司（Oracle）。Java语言的设计理念紧紧围绕“一次编写，到处运行”的跨平台特性，依托Java虚拟机实现对底层硬件架构与操作系统差异的屏蔽与抽象兼容。Java是一种静态类型、以面向对象为核心特征的编程语言，摒弃了C++中复杂的指针运算和多重继承概念，引入了自动内存管理机制，具有功能强大、简单易用、安全性高等特征。
 Java技术体系主要由Java编程语言、Java虚拟机（JVM）及Java应用程序接口（API）三部分核心组件构成，并根据应用场景划分为Java SE（标准版）、Jakarta EE（企业版）及Java ME（微型版）三大平台。
-# JDK
+## JDK
 JDK（JavaDevelopment Kit）是Oracle公司开发的Java语言软件开发工具包，2024年更新至JDK 23版本。其核心包含Java运行环境（JVM及系统类库）及编译器（javac）、打包工具（jar）等开发工具，支持Java SE（标准版）、Jakarta EE（企业版）和Java ME（移动版）平台开发。JDK需配置JAVA_HOME、PATH及CLASSPATH环境变量以运行Java程序，Windows与Linux系统均需通过命令行工具实现编译和测试。自1996年发布以来，JDK逐步引入Servlet、JSP等技术标准。2021年Oracle宣布从JDK 17开始提供免费版本，JDK 21新增虚拟线程、结构化并发预览等特性。JDK 25包含模块导入声明、基元类型模式支持等18项增强功能，提供至少8年长期支持服务至2033年9月，新增内存结构优化与CPU时间分析工具。Oracle每6个月更新一次Java版本，持续扩展AI功能与安全性支持。
 
 JDK与JRE  
@@ -31,7 +31,7 @@ Javah：产生可以调用Java过程的C/C++过程，或建立能被Java程序�
 Javap：Java反汇编器，显示编译类文件中的可访问功能和数据，同时显示字节代码含义  
 Jconsole: Java进行系统调试和监控的工具  
 
-# jdk安装
+### jdk安装
 环境变量配置
 |变量名称|---|变量值|
 |---|---|---|
@@ -39,7 +39,7 @@ Jconsole: Java进行系统调试和监控的工具
 |Path|新建变量或使用系统变量|%JAVA_HOME%\bin 和 %JAVA_HOME%\jre\bin（JDK 9 及以上没有jre目录，无需配置）|
 |CLASSPATH（可选）|JDK 1.5 之前必须配置，需包含当前目录、工具包及运行库路径|.;%JAVA_HOME%\lib\tools.jar;%JAVA_HOME%\lib\dt.jar;%JAVA_HOME%\bin|
 
-## 各版本情况对比
+#### 各版本情况对比
 |版本|是否自带JRE目录|是否需要额外配置|环境变量|
 |---|---|---|---|
 |JDK 8 及更早|有独立 JRE 目录|需分别配置 JDK 和 JRE 路径|---|
