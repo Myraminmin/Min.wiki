@@ -1,8 +1,8 @@
 # Java
-Java是一门通用的、基于类的、面向对象的编程语言，同时它也是一款跨平台的软件，能够实现“一次编写，到处运行”。由Sun Microsystems公司于1995年推出，现归属于甲骨文公司（Oracle）。Java语言的设计理念紧紧围绕“一次编写，到处运行”的跨平台特性，依托Java虚拟机实现对底层硬件架构与操作系统差异的屏蔽与抽象兼容。Java是一种静态类型、以面向对象为核心特征的编程语言，摒弃了C++中复杂的指针运算和多重继承概念，引入了自动内存管理机制，具有功能强大、简单易用、安全性高等特征。
+&nbsp;&nbsp;&nbsp;&nbsp;Java是一门通用的、基于类的、面向对象的编程语言，同时它也是一款跨平台的软件，能够实现“一次编写，到处运行”。由Sun Microsystems公司于1995年推出，现归属于甲骨文公司（Oracle）。Java语言的设计理念紧紧围绕“一次编写，到处运行”的跨平台特性，依托Java虚拟机实现对底层硬件架构与操作系统差异的屏蔽与抽象兼容。Java是一种静态类型、以面向对象为核心特征的编程语言，摒弃了C++中复杂的指针运算和多重继承概念，引入了自动内存管理机制，具有功能强大、简单易用、安全性高等特征。
 Java技术体系主要由Java编程语言、Java虚拟机（JVM）及Java应用程序接口（API）三部分核心组件构成，并根据应用场景划分为Java SE（标准版）、Jakarta EE（企业版）及Java ME（微型版）三大平台。
 ## JDK
-JDK（JavaDevelopment Kit）是Oracle公司开发的Java语言软件开发工具包，2024年更新至JDK 23版本。其核心包含Java运行环境（JVM及系统类库）及编译器（javac）、打包工具（jar）等开发工具，支持Java SE（标准版）、Jakarta EE（企业版）和Java ME（移动版）平台开发。JDK需配置JAVA_HOME、PATH及CLASSPATH环境变量以运行Java程序，Windows与Linux系统均需通过命令行工具实现编译和测试。自1996年发布以来，JDK逐步引入Servlet、JSP等技术标准。2021年Oracle宣布从JDK 17开始提供免费版本，JDK 21新增虚拟线程、结构化并发预览等特性。JDK 25包含模块导入声明、基元类型模式支持等18项增强功能，提供至少8年长期支持服务至2033年9月，新增内存结构优化与CPU时间分析工具。Oracle每6个月更新一次Java版本，持续扩展AI功能与安全性支持。
+&nbsp;&nbsp;&nbsp;&nbsp;JDK（JavaDevelopment Kit）是Oracle公司开发的Java语言软件开发工具包，2024年更新至JDK 23版本。其核心包含Java运行环境（JVM及系统类库）及编译器（javac）、打包工具（jar）等开发工具，支持Java SE（标准版）、Jakarta EE（企业版）和Java ME（移动版）平台开发。JDK需配置JAVA_HOME、PATH及CLASSPATH环境变量以运行Java程序，Windows与Linux系统均需通过命令行工具实现编译和测试。自1996年发布以来，JDK逐步引入Servlet、JSP等技术标准。2021年Oracle宣布从JDK 17开始提供免费版本，JDK 21新增虚拟线程、结构化并发预览等特性。JDK 25包含模块导入声明、基元类型模式支持等18项增强功能，提供至少8年长期支持服务至2033年9月，新增内存结构优化与CPU时间分析工具。Oracle每6个月更新一次Java版本，持续扩展AI功能与安全性支持。
 
 JDK与JRE  
 ● JDK (Java Development Kit)：Java开发工具包，包含编译器（javac）、调试器、文档生成器等开发工具，以及完整的JRE。  
@@ -45,6 +45,33 @@ Jconsole: Java进行系统调试和监控的工具
 |JDK 8 及更早|有独立 JRE 目录|需分别配置 JDK 和 JRE 路径|---|
 |JDK 9 及以上|无独立 JRE 目录|只需配置 JDK 的 JAVA_HOME 和 Path|---|
 |JDK 11 之后|无独立 JRE 目录|连 CLASSPATH 也不需要手动配置了，环境配置比旧版本简单很多|---|
+
+# apache tomcat
+&nbsp;&nbsp;&nbsp;&nbsp;Apache是普通服务器，本身只支持html即普通网页。不仅可以通过插件支持php,还可以与Tomcat连通(单向Apache连接Tomcat,就是说通过Apache可以访问Tomcat资源。反之不然)。  
+&nbsp;&nbsp;&nbsp;&nbsp;Apache只支持静态网页，但像php,cgi,jsp等动态网页就需要Tomcat来处理。 Tomcat是由Apache软件基金会下属的Jakarta项目开发的一个Servlet容器，按照Sun Microsystems提供的技术规范，实现了对Servlet和JavaServer Page（JSP）的支持，并提供了作为Web服务器的一些特有功能，如Tomcat管理和控制平台、安全域管理和Tomcat阀等。由于Tomcat本身也内含了一个HTTP服务器，它也可以被视作一个单独的Web服务器。但是，不能将 Tomcat 和 Apache Web 服务器混淆，Apache Web Server 是一个用 C 语言实现的 HTTP web server；这两个 HTTP web server 不是捆绑在一起的。Apache Tomcat 包含了一个配置管理工具，也可以通过编辑 XML 格式的配置文件来进行配置。
+&nbsp;&nbsp;&nbsp;&nbsp;Apache，nginx，tomcat并称为网页服务三剑客，可见其应用度之广泛。  
+
+**主要区别 **   
+&nbsp;&nbsp;&nbsp;&nbsp;Apache是web服务器，Tomcat是应用（java）服务器，它只是一个servlet容器，是Apache的扩展。 Apache和Tomcat都可以做为独立的web服务器来运行，但是Apache不能解释java程序（jsp,servlet）。  
+&nbsp;&nbsp;&nbsp;&nbsp;两者都是一种容器，只不过发布的东西不同：Apache是html容器，功能像IIS一样；Tomcat是jsp/servlet容器，用于发布jsp及java的，类似的有IBM的websphere、BEA的Weblogic，sun的JRun等等。  
+&nbsp;&nbsp;&nbsp;&nbsp;打个比方：Apache是一辆卡车，上面可以装一些东西如html等。但是不能装水，要装水必须要有容器（桶），Tomcat就是一个桶（装像Java这样的水），而这个桶也可以不放在卡车上。  
+&nbsp;&nbsp;&nbsp;&nbsp;Apache是世界使用排名第一的Web服务器。它可以运行在几乎所有广泛使用的计算机平台上。  
+&nbsp;&nbsp;&nbsp;&nbsp;Apache 源于 NCSAhttpd服务器，经过多次修改，成为世界上最流行的Web服务器软件之一。Apache取自“a patchy server”的读音，意思是充满补丁的服务器，因为它是自由软件，所以不断有人来为它开发新的功能、新的特性、修改原来的缺陷。Apache的特点是简单、速度快、性能稳定，并可做代理服务器来使用。Apache对Linux的支持相当完美。
+
+**产品**  
+&nbsp;&nbsp;&nbsp;&nbsp;Apache有多种产品，可以支持SSL技术，支持多个虚拟主机。Apache是以进程为基础的结构，进程要比线程消耗更多的系统开销，不太适合于多处理器环境，因此，在一个Apache Web站点扩容时，通常是增加服务器或扩充群集节点而不是增加处理器。Apache仍然是世界上用的最多的Web服务器，市场占有率达60%左右。世界上很多著名的Yahoo!、W3 Consortium、Financial Times等都是Apache的产物，它的成功之处主要在于它的源代码开放、有一支开放的开发队伍、支持跨平台的应用（可以运行在几乎所有的Unix、 Windows、Linux系统平台上）以及它的可移植性等方面。  
+&nbsp;&nbsp;&nbsp;&nbsp;Apache的诞生极富有戏剧性。当NCSA WWW服务器项目停顿后，那些使用NCSA WWW服务器的人们开始交换他们用于该服务器的补丁程序，他们也很快认识到成立管理这些补丁程序的论坛是必要的。就这样，诞生了Apache Group，后来这个团体在NCSA的基础上创建了Apache。如果你准备选择Web服务器，毫无疑问Apache是你的最佳选择。
+
+**测评**  
+&nbsp;&nbsp;&nbsp;&nbsp;Tomcat是一个开放源代码、运行servlet和JSP Web应用软件的基于Java的Web应用软件容器。Tomcat Server是根据servlet和JSP规范进行执行的，因此我们就可以说Tomcat Server也实行了Apache-Jakarta规范且比绝大多数商业应用软件服务器要好。  
+&nbsp;&nbsp;&nbsp;&nbsp;Tomcat是Java Servlet 2.2和JavaServer Pages 1.1技术的标准实现，是基于Apache许可证下开发的自由软件。Tomcat是完全重写的Servlet API 2.2和JSP 1.1兼容的Servlet/JSP容器。Tomcat使用了JServ的一些代码，特别是Apache服务适配器。随着Catalina Servlet引擎的出现，Tomcat第四版号的性能得到提升，使得它成为一个值得考虑的Servlet/JSP容器，因此许多WEB服务器都是采用Tomcat。
+**JSP=Java Server Pages (Java服务器网页)  
+**ASP=Active Server Pages (活动服务器网页)  
+**CGI=Common Gateway Interface (通用网关接口)  
+**J2EE=Java 2 Platform, Enterprise Edition (Java2平台,企业版)  
+**XML=eXtensible Markup Language (扩展标记语言)  
+**IIS=Internet Information Server (互联网信息服务器)  
+
 
 # FAQ
 ## 1. 为什么没有 JRE 目录？
