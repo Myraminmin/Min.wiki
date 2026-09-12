@@ -88,7 +88,7 @@ maven/
   bin/， mvn 命令所在  
   boot/， 类加载器  
   conf/， 全局配置 setting.xml  
-  lib/， <- Maven 自身依赖  
+  lib/， Maven 自身依赖  
 
 
 
