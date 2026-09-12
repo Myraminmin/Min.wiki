@@ -107,7 +107,7 @@ JDK 9 之后（包括现在主流的 JDK 11、17、21），‌不再自带独立
 ‌1、以管理员身份‌打开命令提示符或 PowerShell。  
 2、切换到 JDK 安装目录，例如 cd "C:\Program Files\Java\jdk-17.0.1"。  
 3、执行以下命令：‌‌  
-bin\jlink.exe --module-path jmods --add-modules java.desktop --output jre  
+```bin\jlink.exe --module-path jmods --add-modules java.desktop --output jre```  
 执行成功后，JDK 目录下会生成一个 jre 文件夹。这个命令创建的是包含常用模块的标准 JRE；如果你只需要最小化运行时，可以把 java.desktop 换成 java.base（生成的体积更小，约 40MB）。‌‌
 
 ## 2. jdk什么时候需要配置classpath？
@@ -155,8 +155,10 @@ CATALINA_HOME：通常不需要显式配置，但在特定场景下必须配置�
 
 ## 4. tomcat启动闪退
 编辑startup.bat，往第一行添加以下内容
+```
 SET JAVA_HOME=C:Program FilesJavajdk1.8.0_271（Java-JDK路径）  
-SET TOMCAT_HOME=D:Program Filesapache-tomcat-8.5.60（tomcat路径）  
+SET TOMCAT_HOME=D:Program Filesapache-tomcat-8.5.60（tomcat路径）
+```  
 <img width="1425" height="740" alt="image" src="https://github.com/user-attachments/assets/13f53974-0646-4c55-bd72-5c1d86f9fca5" />  
 shutdown.bat跟startup.bat一样修改添加以下
 
