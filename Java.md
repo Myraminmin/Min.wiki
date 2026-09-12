@@ -134,4 +134,11 @@ CATALINA_HOME：通常不需要显式配置，但在特定场景下必须配置�
 
 总结：对于日常开发和单机测试，你只需要确保 JAVA_HOME 配置正确即可；如果是生产环境、多实例部署或需要配置为系统服务，则建议将 CATALINA_HOME 也显式配置到系统环境变量中。  
 
+## 4. tomcat启动闪退
+编辑startup.bat，往第一行添加以下内容
+SET JAVA_HOME=C:Program FilesJavajdk1.8.0_271（Java-JDK路径）  
+SET TOMCAT_HOME=D:Program Filesapache-tomcat-8.5.60（tomcat路径）  
+<img width="1425" height="740" alt="image" src="https://github.com/user-attachments/assets/13f53974-0646-4c55-bd72-5c1d86f9fca5" />  
+shutdown.bat跟startup.bat一样修改添加以下
+
 
